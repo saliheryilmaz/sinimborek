@@ -36,3 +36,21 @@
     width: 108px;
   }
 }
+
+.tray-photo {
+  margin-top: 42px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.tray-photo h2 {
+  margin: 0 0 15px;
+  font-size: clamp(28px, 3vw, 38px);
+}
+
+.tray-photo img {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  border-radius: 6px;
+}
