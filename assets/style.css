@@ -6,19 +6,33 @@
 @media(max-width:900px){.offers{grid-template-columns:1fr}.offer img{max-height:225px}}
 @media(max-width:580px){.nav nav{justify-content:space-between;gap:6px;font-size:14px}.offer{grid-template-columns:30% 1fr}.offer>div{padding:17px}.offer h3{font-size:24px}.campaigns{padding:35px 0}.offer img{max-height:none}}
 
-.brand img {
+.brand {
+  position: relative;
   display: block;
-  width: 132px;
-  height: auto;
+  flex: none;
+  width: 136px;
+  aspect-ratio: 620 / 590;
+  overflow: hidden;
   border-radius: 4px;
 }
 
+.brand img {
+  position: absolute;
+  display: block;
+  width: 227.1%;
+  max-width: none;
+  height: auto;
+  top: 50%;
+  left: 51.5%;
+  transform: translate(-50%, -50%);
+}
+
 .nav > .brand {
-  padding-block: 5px;
+  margin-block: 5px;
 }
 
 @media (max-width: 580px) {
-  .brand img {
+  .brand {
     width: 108px;
   }
 }
