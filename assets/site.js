@@ -7,7 +7,10 @@ if (order) {
     const lines = ['Merhaba Sinim Börek, ' + order.dataset.item + ' sipariş etmek istiyorum.'];
     if (variant) lines.push('Çeşit: ' + variant.value);
     if (quantity.value.trim()) lines.push('Miktar: ' + quantity.value.trim());
-    lines.push('Güncel fiyat ve teslimat bilgisi alabilir miyim?');
+    const price = variant ? variant.selectedOptions[0].dataset.price : order.dataset.price;
+    order.querySelector('.product-price').textContent = price || 'Fiyat sorunuz';
+    if (price) lines.push('Liste fiyatı: ' + price);
+    lines.push(price ? 'Teslimat bilgisi alabilir miyim?' : 'Güncel fiyat ve teslimat bilgisi alabilir miyim?');
     const destination = new URL(link.href);
     destination.searchParams.set('text', lines.join('\n'));
     link.href = destination.href;

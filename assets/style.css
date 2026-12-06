@@ -54,3 +54,5 @@
   height: auto;
   border-radius: 6px;
 }
+
+.product-price { font-size: clamp(1.35rem, 2vw, 1.8rem); }
